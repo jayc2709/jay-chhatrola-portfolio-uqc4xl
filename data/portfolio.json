@@ -1,0 +1,365 @@
+{
+  "personalInfo": {
+    "name": "Jay Chhatrola",
+    "role": "Senior Flutter Engineer",
+    "email": "jaychhatrola27@gmail.com",
+    "gender": "male",
+    "phone": "+91 6354548711",
+    "location": "Ahmedabad, Gujarat, India",
+    "linkedin": "https://www.linkedin.com/in/jay-chhatrola",
+    "github": "https://github.com/jc-27901",
+    "portfolio": "https://medium.com/@jayc_69852",
+    "available": true
+  },
+  "tagline": "Crafting High-Performance, Scalable Cross-Platform Mobile Experiences with Flutter & Dart.",
+  "bio": "A seasoned Flutter Developer with over 3 years of experience specializing in architecting high-performance, scalable cross-platform iOS and Android applications. Expert in modern state management solutions like BLoC/Cubit, repository and data-source patterns, and implementing clean architecture principles. Proven track record in integrating complex REST and GraphQL APIs, delivering robust app localization, and developing comprehensive unit tests for critical applications across healthcare, property-tech, and wearable domains.",
+  "philosophy": [
+    "User-centric design is non-negotiable for impactful applications.",
+    "Clean architecture and robust testing are foundational for scalable software.",
+    "Continuous learning and embracing new technologies drive innovation."
+  ],
+  "stats": [
+    {
+      "label": "Years Experience",
+      "value": "3+"
+    },
+    {
+      "label": "Apps Shipped",
+      "value": "7+"
+    },
+    {
+      "label": "Client Satisfaction",
+      "value": "95%"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Dart",
+      "category": "Languages",
+      "proficiency": 95
+    },
+    {
+      "name": "Flutter SDK (Mobile, Web)",
+      "category": "Frameworks",
+      "proficiency": 95
+    },
+    {
+      "name": "Java",
+      "category": "Languages",
+      "proficiency": 70
+    },
+    {
+      "name": "Node.js",
+      "category": "Languages",
+      "proficiency": 65
+    },
+    {
+      "name": "BLoC / Cubit",
+      "category": "State Management",
+      "proficiency": 90
+    },
+    {
+      "name": "Provider (ChangeNotifier)",
+      "category": "State Management",
+      "proficiency": 80
+    },
+    {
+      "name": "GetX",
+      "category": "State Management",
+      "proficiency": 75
+    },
+    {
+      "name": "Repository Pattern",
+      "category": "Architecture",
+      "proficiency": 90
+    },
+    {
+      "name": "Data Source Pattern",
+      "category": "Architecture",
+      "proficiency": 85
+    },
+    {
+      "name": "Clean Architecture",
+      "category": "Architecture",
+      "proficiency": 88
+    },
+    {
+      "name": "GraphQL (graphql_flutter, ferry)",
+      "category": "APIs",
+      "proficiency": 85
+    },
+    {
+      "name": "REST APIs",
+      "category": "APIs",
+      "proficiency": 90
+    },
+    {
+      "name": "Socket.IO",
+      "category": "Realtime",
+      "proficiency": 80
+    },
+    {
+      "name": "WebSocket",
+      "category": "Realtime",
+      "proficiency": 80
+    },
+    {
+      "name": "Flutter Unit Testing",
+      "category": "Testing",
+      "proficiency": 85
+    },
+    {
+      "name": "Flutter Intl / Localization",
+      "category": "Development Tools",
+      "proficiency": 85
+    },
+    {
+      "name": "go_router / Navigator 2.0",
+      "category": "Navigation",
+      "proficiency": 85
+    },
+    {
+      "name": "Realm",
+      "category": "Databases",
+      "proficiency": 80
+    },
+    {
+      "name": "Hive",
+      "category": "Databases",
+      "proficiency": 80
+    },
+    {
+      "name": "Firebase Services",
+      "category": "Backend Services",
+      "proficiency": 85
+    },
+    {
+      "name": "AWS / GCP",
+      "category": "Cloud Platforms",
+      "proficiency": 70
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "DevOps / CI/CD",
+      "proficiency": 80
+    },
+    {
+      "name": "App/Play Store Connect",
+      "category": "Deployment",
+      "proficiency": 85
+    },
+    {
+      "name": "Git",
+      "category": "Version Control",
+      "proficiency": 90
+    },
+    {
+      "name": "JIRA / Confluence",
+      "category": "Project Management",
+      "proficiency": 85
+    },
+    {
+      "name": "BLE (Bluetooth Low Energy)",
+      "category": "Hardware Integration",
+      "proficiency": 75
+    },
+    {
+      "name": "Google Maps API",
+      "category": "Mapping",
+      "proficiency": 80
+    },
+    {
+      "name": "CustomPainter",
+      "category": "UI/UX",
+      "proficiency": 85
+    }
+  ],
+  "projects": [
+    {
+      "id": "01",
+      "name": "Leez – Property Management App",
+      "shortDescription": "Full-stack property management platform for iOS, Android, and Web, featuring advanced state management, GraphQL integration, and CI/CD.",
+      "longDescription": "Architected a comprehensive cross-platform (iOS, Android, Web) rental platform encompassing over 40 distinct screens. Implemented BLoC/Cubit with a strict repository and data-source pattern for all remote and local data access, ensuring robust data integrity and separation of concerns. Consumed complex GraphQL APIs for structured property queries, leveraging Apollo-style caching for optimized performance. Developed a sophisticated 6-step lease wizard, integrating Firebase phone OTP for secure signing, canvas-based digital signatures, and JWT + Hive-backed session management, augmented with FCM push notifications across all application states. Achieved full app localization supporting English and multiple regional languages via ARB files and flutter_localizations. Authored extensive unit test cases for all BLoC cubits and repository methods, achieving over 80% critical-path coverage. Established GitHub Actions CI/CD pipelines for flavor-based Android/iOS builds, enabling automated Play Store & App Store Connect deployment. Maintained detailed technical specifications and documentation in Confluence.",
+      "technologies": [
+        "Flutter (Mobile + Web)",
+        "BLoC/Cubit",
+        "Provider",
+        "GraphQL",
+        "go_router",
+        "Socket.IO",
+        "Firebase",
+        "GitHub Actions",
+        "Hive",
+        "FCM",
+        "ARB files",
+        "flutter_localizations",
+        "Unit Testing",
+        "Confluence"
+      ],
+      "link": "",
+      "github": "",
+      "featured": true,
+      "color": "#F0F8FF"
+    },
+    {
+      "id": "02",
+      "name": "AiDent - AI-Powered Oral Scan Module",
+      "shortDescription": "Developed an AI-powered oral scan module for a healthcare app, integrating sensor data, custom UI, and voice guidance.",
+      "longDescription": "Built an innovative AI-powered oral scan module for the AiDent application (available on Play Store & App Store). This module utilized accelerometer pitch/roll detection to guide users, featuring a custom CustomPainter bubble-level UI for intuitive alignment. It incorporated an auto-capture mechanism with a 3-second countdown and integrated the camera, sensors_plus, and flutter_tts for guided voice-assisted 3-step scanning, providing a seamless and accurate user experience.",
+      "technologies": [
+        "Flutter",
+        "BLoC/Cubit",
+        "CustomPainter",
+        "Camera",
+        "Sensors_plus",
+        "Flutter_tts"
+      ],
+      "link": "",
+      "github": "",
+      "featured": true,
+      "color": "#FFF0F5"
+    },
+    {
+      "id": "03",
+      "name": "HIPAA-Compliant Healthcare Applications Suite",
+      "shortDescription": "Engineered a suite of HIPAA-compliant healthcare applications with robust security, offline capabilities, and digital signature features.",
+      "longDescription": "Led the development of a suite of HIPAA-compliant healthcare applications, including IMS Care, IMS EasySign, and MEM App. Utilized BLoC state management and the repository pattern for clean, maintainable data layers. Implemented secure canvas-based digital signatures and integrated Firebase OTP for identity verification, complemented by robust backend token validation. Integrated both GraphQL and REST APIs for efficient and typed data fetching, and leveraged Realm database for offline-first data persistence, crucial for clinical workflows. Authored comprehensive unit and widget test suites to ensure critical healthcare flows met stringent quality thresholds before each production release. Documented detailed feature specifications, API contracts, and architecture decisions in Confluence, and successfully shipped 4 production applications to both the App Store & Play Store through the full SDLC. Developed pixel-perfect custom widgets and reusable component libraries, maintaining high design-system fidelity across iOS and Android platforms.",
+      "technologies": [
+        "Flutter",
+        "BLoC",
+        "Repository Pattern",
+        "Firebase OTP",
+        "GraphQL APIs",
+        "REST endpoints",
+        "Realm",
+        "Confluence",
+        "App Store",
+        "Play Store"
+      ],
+      "link": "",
+      "github": "",
+      "featured": true,
+      "color": "#E6E6FA"
+    },
+    {
+      "id": "04",
+      "name": "flutter_easy_select Package",
+      "shortDescription": "Published a widely used Flutter package for simplified dropdown and multi-select widgets on pub.dev.",
+      "longDescription": "Developed and published 'flutter_easy_select', a Flutter package on pub.dev designed to simplify the implementation of dropdown and multi-select widgets, enhancing developer efficiency and improving user experience in various applications.",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "pub.dev"
+      ],
+      "link": "https://pub.dev/packages/flutter_easy_select",
+      "github": "https://github.com/jc-27901/flutter_easy_select",
+      "featured": false,
+      "color": "#F5F5DC"
+    },
+    {
+      "id": "05",
+      "name": "Technical Blog: Flutter Device Calendar",
+      "shortDescription": "Authored a highly-read technical blog post on Flutter device calendar integration, featured in Flutter search results.",
+      "longDescription": "Authored a technical blog post titled 'Flutter Device Calendar: Insert Events without Intent' that garnered over 2,100 reads and was featured prominently in Flutter search results. This article provided in-depth insights and practical solutions for integrating device calendars in Flutter applications without relying on explicit intents, demonstrating a deep understanding of Flutter's capabilities.",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Technical Writing"
+      ],
+      "link": "https://medium.com/@jayc_69852",
+      "github": "",
+      "featured": false,
+      "color": "#F0FFF0"
+    },
+    {
+      "id": "06",
+      "name": "GDSC Mobile Development Lead & Mentor",
+      "shortDescription": "Led Flutter workshops and mentored students in mobile app development, focusing on BLoC architecture and clean code.",
+      "longDescription": "Served as the Mobile Development Lead for the Google Developer Student Club (GDSC), where I conducted comprehensive Flutter workshops. These workshops covered essential topics such as BLoC architecture, clean code principles, and real-world application development. I actively mentored students, guiding them through the entire end-to-end project delivery process, fostering their skills and confidence in mobile development.",
+      "technologies": [
+        "Flutter",
+        "BLoC",
+        "Mentorship",
+        "Clean Code"
+      ],
+      "link": "",
+      "github": "",
+      "featured": false,
+      "color": "#F8F8FF"
+    }
+  ],
+  "experience": [
+    {
+      "id": "01",
+      "title": "Software Developer",
+      "company": "InheritX Solutions",
+      "duration": "May 2025 – Present",
+      "description": "As a Software Developer at InheritX Solutions, I serve as a primary client-facing POC, adept at gathering requirements, meticulously documenting technical specifications in Confluence, and ensuring smooth project delivery across dynamic cross-functional teams. I architect Flutter applications using advanced BLoC/Cubit state management coupled with repository and data-source patterns, guaranteeing clear separation of concerns and highly testable business logic layers. My expertise extends to building real-time features like chat and live status updates using Socket.IO/WebSocket, and developing/integrating robust GraphQL APIs with proper error handling and caching via graphql_flutter. I strategically apply BLoC, Provider, and GetX patterns, selecting the optimal architecture based on app complexity to deliver maintainable and scalable codebases. A notable achievement includes building an AI-powered oral scan module for the AiDent app (Play Store & App Store), which utilizes accelerometer pitch/roll detection, a custom CustomPainter bubble-level UI, and auto-capture with a 3-second countdown, integrating camera, sensors_plus, and flutter_tts for guided voice-assisted 3-step scanning. Furthermore, I've implemented comprehensive app localization supporting multiple languages/regions using flutter_localizations and ARB files, facilitating successful regional product rollouts, and authored extensive unit test cases using flutter_test and bloc_test to validate BLoC state transitions, repository logic, and API response handling.",
+      "technologies": [
+        "Flutter",
+        "BLoC/Cubit",
+        "Repository Pattern",
+        "Data Source Pattern",
+        "Confluence",
+        "Socket.IO",
+        "WebSocket",
+        "GraphQL APIs",
+        "graphql_flutter",
+        "Provider",
+        "GetX",
+        "CustomPainter",
+        "camera",
+        "sensors_plus",
+        "flutter_tts",
+        "flutter_localizations",
+        "ARB files",
+        "flutter_test",
+        "bloc_test"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Programmer Analyst",
+      "company": "Meditab Software (India) Pvt. Ltd.",
+      "duration": "Dec 2022 – Apr 2025",
+      "description": "At Meditab Software, I engineered a suite of HIPAA-compliant healthcare applications—IMS Care, IMS EasySign, and MEM App—leveraging BLoC state management and the repository pattern for clean data layers. My responsibilities included implementing canvas-based digital signatures, Firebase OTP for identity verification, and robust backend token validation. I skillfully integrated both GraphQL and REST APIs for efficient, typed data fetching and implemented Realm database for offline-first data persistence, crucial for seamless clinical workflows. I was responsible for writing comprehensive unit and widget test suites, ensuring critical healthcare flows met stringent quality thresholds before each production release. Beyond development, I meticulously documented feature specifications, API contracts, and architecture decisions in Confluence, and successfully shipped 4 production applications to both the App Store & Play Store through the full Software Development Life Cycle. I also excelled in developing pixel-perfect custom widgets and reusable component libraries, maintaining high design-system fidelity across iOS and Android platforms.",
+      "technologies": [
+        "BLoC",
+        "Repository Pattern",
+        "Firebase OTP",
+        "GraphQL APIs",
+        "REST endpoints",
+        "Realm",
+        "Confluence",
+        "App Store",
+        "Play Store"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Flutter Associate",
+      "company": "DS Infoway",
+      "duration": "May 2022 – Jul 2022",
+      "description": "During my tenure as a Flutter Associate at DS Infoway, I was instrumental in developing a sophisticated ride-booking application for a mobility startup. I utilized Flutter to build a responsive and intuitive user interface, seamlessly integrating Google Maps APIs for location-based services and navigation. A key aspect of my role involved applying the repository pattern and BLoC state management to ensure a robust, scalable, and maintainable codebase, laying a strong foundation for the application's future growth and feature expansion.",
+      "technologies": [
+        "Flutter",
+        "Google Maps APIs",
+        "Repository Pattern",
+        "BLoC"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. in Computer Science & Engineering",
+      "institution": "Charotar University of Science and Technology (CHARUSAT)",
+      "year": "2019 – 2023"
+    }
+  ],
+  "socials": {
+    "github": "https://github.com/jc-27901",
+    "linkedin": "https://www.linkedin.com/in/jay-chhatrola",
+    "twitter": "",
+    "email": "jaychhatrola27@gmail.com"
+  }
+}
